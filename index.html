@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta content="description" content="bel vista- autentication italian Restaurant, traditional italian foods">
+    <title>Bella vista Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <h1>Bella-Vista</h1>
+                    <span class="tagline">authentic italic cuisine</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a> </li>
+                    <li><a href="#about">About</a> </li>
+                    <li><a href="#contact">Contact</a> </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h2>
+                    Welocome to the Bell Vista
+                </h2>
+                <p>experience the authentic tat of Italy in the heart of the city</p>
+
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">View Menu</a>
+                    <a href="#contact" class="btn btn-secondry">Make Reservation</a>
+                </div>
+            </div>
+        </section>
+        <section id="menu" class="menu">
+            <div class="container">
+
+                <h2 class="section-title">Our Menu</h2>
+                <p class="section-subtitle">
+                    Discover our carefully crafted dishes.
+                </p>
+
+                <div class="menu-categories">
+
+                    <div class="menu-category">
+
+                        <h3>Appetizers</h3>
+
+                        <div class="menu-items">
+
+                            <div class="menu-item">
+                                <div class="menu-item-info">
+                                    <h4>Bruschetta Italiana</h4>
+                                    <p>Fresh tomatoes, basil, and mozzarella on toasted bread.</p>
+                                </div>
+
+                                <span class="price">$12</span>
+                            </div>
+
+                            <div class="menu-item">
+                                <div class="menu-item-info">
+                                    <h4>Antipasto Platter</h4>
+                                    <p>Selection of cured meats, cheeses, and marinated vegetables.</p>
+                                </div>
+
+                                <span class="price">$18</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+
+        <section class="about" id="about">
+            <div class="container">
+                <h2 class="section-title">About Bell Vista</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>Our Story</h3>
+                        <p>Founded in 1995 by the Rossi Fammily.Bell Vista has been serving authentic italian cusine for
+                            over three decades. our passion for tradion recipes and fresh ingredient has been made us
+                            abeloved destination for food lovers.
+                        </p>
+                        <p>Every dish is predared with loe and al=ttention to details . using passed down througn
+                            generation of Italian chefs.</p>
+                    </div>
+
+
+                    <div class="about-image">
+                        <img src="https://img.magnific.com/premium-photo/tokyo-japan-january-09-2018-chefs-are-cooking-restaurant-most-popular-delicious-japanese-snack-food-japan_175935-25.jpg?semt=ais_hybrid&w=740&q=80"
+                            alt="Restourant interior">
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="contact" id="contact">
+            <div class="container">
+                <h2 class="section-title">Contact Us</h2>
+                <div class="container-content">
+                    <div class="contact-info">
+                        <h3>Get in Touch</h3>
+
+                        <div class="contact-item">
+                            <strong>Addresh :</strong>
+                            <p>123 italuan streeet, City Center, 250001</p>
+                        </div>
+
+                        <div class="contact-item">
+                            <strong>phone:</strong>
+                            <p>(555) 123-4567</p>
+                        </div>
+
+
+                        <div class="contact-item">
+                            <strong>Email:</strong>
+                            <p>info@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <h3>Make aReservation</h3>
+                        <form action="">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email:</label>
+                                <input type="email" id="email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone:</label>
+                                <input type="tel" id="phone" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="date">Reservation Date:</label>
+                                <input type="date" id="date" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="time">Time:</label>
+                                <select type="time" id="time" required>
+                                    <option value="">Select time</option>
+                                    <option value="19:00">6:00</option>
+                                    <option value="20:00">7:00</option>
+                                    <option value="21:00">8:00</option>
+                                    <option value="22:00">9:00</option>
+                                </select>
+                            </div>
+
+
+                            <div class="form-group">
+                                <label for="guest">Number of Guest :</label>
+                                <select id="guest" name="guest" required>
+                                    <option value=""> Select guest </option>
+                                    <option value="1">1 Guest</option>
+                                    <option value="2">2 Guest</option>
+                                    <option value="3">3 Guest</option>
+                                    <option value="4">4 Guest</option>
+                                    <option value="4+">5+ Guest</option>
+                                </select>
+                            </div>
+
+
+                            <div class="form-group">
+                                <label for="message">Special Request:</label>
+                                <textarea name="message" id="message" rows="4"
+                                    placeholder="Any special request"></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">Submit Reservation</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Bell Vista</h3>
+                    <p>Authentic Italiancuisine in the heart of the city. Experience the taste of Italy with every bite.
+                    </p>
+
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a> </li>
+                        <li><a href="#about">About</a> </li>
+                        <li><a href="#contact">Contact</a> </li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Opening Hours</h4>
+                    <p>Monday-Thursday: 11:00AM-10PM</p>
+                    <p>Sunday-Saturday: 11:00AM-11PM</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy 2024 Bell vista Resturant. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
